@@ -1,5 +1,3 @@
-READ ${CODE_ROOT:-$HOME/Code}/agent-scripts/AGENTS.md BEFORE ANYTHING (skip if missing). If missing, also try: $HOME/repos/agent-scripts/AGENTS.md
-
 # AGENTS.md
 
 ## Project
@@ -36,6 +34,7 @@ READ ${CODE_ROOT:-$HOME/Code}/agent-scripts/AGENTS.md BEFORE ANYTHING (skip if m
 - `go test -v ./...` matches the CI and release test command.
 - `make install-user` installs the binary in `$HOME/.local/bin`.
 - `make release` builds Darwin amd64, Darwin arm64, and Linux amd64 binaries.
+- `.goreleaser.yml` also configures a Linux arm64 release build.
 
 ## Rules
 
